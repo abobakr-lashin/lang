@@ -1,0 +1,11 @@
+{
+  "shop": "Shop",
+  "cart": "Cart",
+  "account": "My Account",
+  "wishlist": "Wishlist",
+
+  "panelShop": "Selected Products",
+  "panelCart": "Cart",
+  "panelAccount": "My Account",
+  "panelWishlist": "Wishlist"
+}

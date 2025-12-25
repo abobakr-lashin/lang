@@ -1,0 +1,45 @@
+{
+  "home": "Home",
+  "services": "Shop",
+  "sectors": "Corporate Gifts",
+  "successStories": "Business Services",
+  "blog": "Our Shops",
+  "about": "Farmers Services",
+    "Menu": "Menu",
+
+
+  "servicesGroup": {
+    "digitalMarketing": "Digital Marketing",
+    "ads": "Ads Management",
+    "seo": "SEO",
+    "content": "Content Marketing",
+    "social": "Social Media",
+
+    "branding": "Branding & Design",
+    "uiux": "Visual Identity",
+    "socialDesign": "Social Designs",
+    "motion": "Motion Graphics",
+
+    "web": "Web & Development",
+    "websites": "Corporate Websites",
+    "ecommerce": "E-commerce",
+    "analytics": "Analytics & Measurement"
+  },
+
+  "aria": {
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "submenu": "Submenu"
+  },
+  "cta":{
+
+  "action": {
+    "book": "Contact us"
+  },
+  "aria": {
+    "book":"Contact us"
+  }
+
+
+  }
+}
