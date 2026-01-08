@@ -5,6 +5,13 @@ export default function Home() {
     <div>
  
         <LanguageSwitcher />
+
+       
+<h1>
+  
+   updates
+  
+  </h1>
       </div>
   )
 }
